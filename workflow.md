@@ -1,8 +1,8 @@
 # Coding workflow
 
-This is the process the `/codeclr` and `/codereg` skills follow. GitHub issues structure the work, a fresh session builds each issue, and a human looks at the result at review gates. Install it as `~/.claude/workflow.md`. A repo's own CLAUDE.md overrides it.
+The `/codeclr` and `/codereg` skills read this file. It lives at `~/.claude/workflow.md`. A repo's own CLAUDE.md wins where the two disagree.
 
-Alignment uses the `grilling`, `domain-modeling`, `prototype`, `tdd`, `code-review` and `pr` skills from the mattpocock-skills plugin. The rest is Claude Code's explore, plan, code, verify, commit and review stages, per issue.
+It uses the `grilling`, `domain-modeling`, `prototype`, `tdd`, `code-review` and `pr` skills from the mattpocock-skills plugin.
 
 ## How we split the work
 - The human states intent and answers the grilling. The agent runs the rest of the process, including merging.
@@ -52,7 +52,7 @@ Only when the grilling named expensive decisions. Make milestone `M0 Vision` wit
 
 ### 2. Issues
 - Split the approved design into GitHub issues with `gh issue create`. Each issue is one vertical slice that works end to end, with its done criteria and the check that proves it.
-- Group them in a milestone per build phase. Labels: `feature`, `bug`, `tech-debt`, and `review-gate` for the gates the design names.
+- Group them in a milestone per build phase. Labels: `feature`, `bug`, `tech-debt`, and `review-gate` for the gates the design names. If the repo lacks these labels, create them first with `gh label create <name> --force`.
 - A gate issue's body has a line `**Review artifact:** <what the human will see>`.
 - Label each issue `model:sonnet` (clear done criteria, a failing check, a pattern to follow) or `model:opus` (the riskiest issue, architecture, data model, simulation, networking, an unreproduced bug, or any doubt).
 - One issue is one session by default. When a small issue needs what an earlier one learned and touches the same files, add `Same session as #N` so both run in one session. Keep a group to 2 or 3 small issues.

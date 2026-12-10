@@ -4,8 +4,6 @@ description: Clear-per-issue coding mode. Each session builds one issue (or one 
 disable-model-invocation: true
 ---
 
-!`~/.claude/hooks/code-mode.sh set codeclr`
-
 Read `~/.claude/workflow.md` and the current repo's CLAUDE.md. Follow them, with the rules below. Any `/codereg` rules from earlier in this session no longer apply. Confirm the mode in one line, then start.
 
 ## Why
