@@ -34,7 +34,7 @@ Optional, for the mode record: add `~/.claude/hooks/code-mode.sh` as a `SessionS
 1. Grill the design in `/codereg` (see `workflow.md`), write the issues with labels `model:sonnet` or `model:opus`, `Blocked by #N` lines and `review-gate` where you want to look.
 2. Run `/codeclr` in a chat for one issue, then `/clear`. Or run `python3 ~/.claude/scripts/codeloop.py --max 5` from the repo in a terminal you can see.
    `--dry-run` shows the next issue and the command without running anything.
-3. At a review gate the loop stops. Look at `review/<N>/`, then label the issue `approved` or `changes-requested`, or use the Approve and Request changes buttons of the `project-map` panel in [herdr-claude-mods](https://github.com/Bjorn-Pettersson/herdr-claude-mods).
+3. At a review gate the loop stops. Look at `review/<N>/`, then label the issue `approved` or `changes-requested`, or use the Approve and Request changes buttons of the `project-map` panel in [herdr-project-map](https://github.com/Bjorn-Pettersson/herdr-project-map).
 
 ## Read before an unattended run
 
